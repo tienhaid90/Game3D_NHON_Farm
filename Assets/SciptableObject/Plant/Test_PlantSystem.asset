@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93fe17d6923b27947b415e590945ddee, type: 3}
+  m_Name: Test_PlantSystem
+  m_EditorClassIdentifier: 
+  PlantName: test
+  CropTime: 2
+  DeathTime: 0
+  PlantPrefab:
+  - {fileID: 2616380849529304219, guid: 5767c325042b4e14593edf8210512b46, type: 3}
+  - {fileID: 8971666510253206228, guid: f453d466aceaeab449eb5578ef6773f4, type: 3}
+  - {fileID: 8950799759698697539, guid: 1d48a6dc2680dc441946ece9fd1e4f4e, type: 3}
+  - {fileID: 2781913728762852302, guid: b99fcbff0aef8124e98b84f26d95a4f1, type: 3}
