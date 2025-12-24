@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93fe17d6923b27947b415e590945ddee, type: 3}
+  m_Name: 302
+  m_EditorClassIdentifier: 
+  ID_Plant: 302
+  PlantName: "C\xE2y Chu\u1ED1i"
+  CropTime: 5
+  PlantPrefab:
+  - {fileID: 693847434556552365, guid: c7e77e3c9ed9ebe43b7dec76c1986a05, type: 3}
+  - {fileID: 3473577192776382859, guid: 72ec7fd2d9150864abe3fec58ec65dfe, type: 3}
+  - {fileID: 8218145323433141865, guid: 6d9997a6c6c8c1e43ac3e28f13620d9d, type: 3}
+  - {fileID: 5175620290017514947, guid: 061158293110c4543a6dbe2b8efba956, type: 3}
+  HarvestItem: {fileID: 7573828096086646952, guid: aded1ac351746524b8a7440a365d5a05,
+    type: 3}
+  HarvestAmount: 12

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b1c1dae20604b94e9fec38332c9c9fb, type: 3}
+  m_Name: New Plant Plot Data
+  m_EditorClassIdentifier: 
+  barrenSoilPrefab: {fileID: 8606521983442922455, guid: fa786c71c8b3bc1469a76eab28e3f803,
+    type: 3}
+  drySoilPrefab: {fileID: 2066562961840622685, guid: 12b879b647bad9342a48a88be6837778,
+    type: 3}
+  fertileSoilPrefab: {fileID: 4290994175177947234, guid: ca91b6d505d03a342aab5bd9e6219f15,
+    type: 3}
+  waterRetentionTime: 40
+  dryOutTime: 150
+  hoeSound: {fileID: 0}
+  waterSound: {fileID: 0}
+  plantSound: {fileID: 0}
+  plantOffset: {x: 0, y: 0.1, z: 0}

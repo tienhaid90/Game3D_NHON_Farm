@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 313847ae666d749428745783bee91c0c, type: 3}
+  m_Name: "Ng\xF4"
+  m_EditorClassIdentifier: 
+  ID_Item: 12
+  DisplayName: "B\u1EAFp Ng\xF4"
+  Description: "Nh\u1EADn \u0111\u01B0\u1EE3c khi thu ho\u1EA1ch C\xE2y Ng\xF4"
+  Icon: {fileID: 21300000, guid: b0e9281dad6f1aa45875aecd60bfeadf, type: 3}
+  MaxStackSize: 14
+  Price: 1
+  PrefabItem: {fileID: 1924023530525407776, guid: 61b74613ad59c8a40a332ec213eeb6a2,
+    type: 3}
+  HandItem: {fileID: 2239441899357069517, guid: 443167861e4bfa54893fc178e84c850e,
+    type: 3}

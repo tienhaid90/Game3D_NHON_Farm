@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 313847ae666d749428745783bee91c0c, type: 3}
+  m_Name: HoaLy
+  m_EditorClassIdentifier: 
+  ID_Item: 21
+  DisplayName: Hoa Ly
+  Description: "Nh\u1EADn \u0111\u01B0\u1EE3c khi thu ho\u1EA1ch Hoa Ly"
+  Icon: {fileID: 21300000, guid: 8af154f2b1b8584418d2ad90830b6206, type: 3}
+  MaxStackSize: 8
+  Price: 1
+  PrefabItem: {fileID: 4390444371514753070, guid: 75c3326fd2d3f3941a42f5491328c05a,
+    type: 3}
+  HandItem: {fileID: 3870188261172993714, guid: a296de1de1477cd438c7b52f07db08c9,
+    type: 3}

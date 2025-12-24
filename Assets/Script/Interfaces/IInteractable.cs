@@ -1,0 +1,15 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.Events;
+
+public interface IInteractable 
+{
+    public UnityAction<IInteractable> OnInteractableComplete {  get; set; }
+
+    bool KeepInteraction { get; }
+
+    public void Interact(Interactor interactor, out bool interactSuccessful);
+
+    public void EndInteraction();
+}

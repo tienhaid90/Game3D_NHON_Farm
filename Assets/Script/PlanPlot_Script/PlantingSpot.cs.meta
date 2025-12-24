@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 108e21ad408e47b448054589c0152fea
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - soilSpawnPoint: {instanceID: 0}
+  - plantSpawnPoint: {instanceID: 0}
+  - plotData: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
